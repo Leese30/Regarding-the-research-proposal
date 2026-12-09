@@ -23,12 +23,18 @@ Guo, Z. & Ren, X. (2025). An exploratory study of the relationship between objec
 
 4. これまでの文献調査
 
-・Rethinking Dynamic Difficulty Adjustment for Video Game Design (2024)：OGDとSGDを区別し、ゲームの設計目標に応じたDDAを提案。
-・Affective Game Computing: A Survey (2023)：情動ゲームループ、情報取得、状態推定、アノテーションなどを整理。
-・Exploring Dynamic Difficulty Adjustment Methods for Video Games (2024)：Unity FPSで5種類のDDA条件を比較。楽しさ・享受に有意差はなかった。
-・Adaptive User Modelling in Car Racing Games Using Behavioural and Physiological Data (2017)：ゲームログと視線等を利用したユーザーモデル。追加情報の有用性を検討する参考となる。
-・The Arousal Video Game AnnotatIoN (AGAIN) Dataset (2021)：プレイ映像を見ながら覚醒度を回顧的に評価する方法。参照ラベルの取得に関する参考。
-・A Framework for Designing Reinforcement Learning Agents with Dynamic Difficulty Adjustment in Single-player Action Video Games (2024)：SARSAによるDDA。勝率やプレイ時間を報酬とする場合の課題を考えた。
+1 Rethinking Dynamic Difficulty Adjustment for Video Game Design (2024)：
+    OGDとSGDを区別し、ゲームの設計目標に応じたDDAを提案。
+2 Affective Game Computing: A Survey (2023)：
+    情動ゲームループ、情報取得、状態推定、アノテーションなどを整理。
+3 Exploring Dynamic Difficulty Adjustment Methods for Video Games (2024)：
+    Unity FPSで5種類のDDA条件を比較。楽しさ・享受に有意差はなかった。
+4 Adaptive User Modelling in Car Racing Games Using Behavioural and Physiological Data (2017)：
+    ゲームログと視線等を利用したユーザーモデル。追加情報の有用性を検討する参考となる。
+5 The Arousal Video Game AnnotatIoN (AGAIN) Dataset (2021)：
+    プレイ映像を見ながら覚醒度を回顧的に評価する方法。参照ラベルの取得に関する参考。
+6 A Framework for Designing Reinforcement Learning Agents with Dynamic Difficulty Adjustment in Single-player Action Video Games (2024)：
+    SARSAによるDDA。勝率やプレイ時間を報酬とする場合の課題を考えた。
 
 5. 現時点で考えていること
 
